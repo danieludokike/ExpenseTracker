@@ -1,0 +1,18 @@
+[
+    {
+        "id": "870eb9aa-3399-4de8-9faa-bfa2ff231c63",
+        "data": {
+            "amount": 50,
+            "category": "Food",
+            "description": "Lunch"
+        }
+    },
+    {
+        "id": "4bda805c-dea1-4b39-ad57-ae4584592c46",
+        "data": {
+            "amount": 20,
+            "category": "Transport",
+            "description": "Bus fare"
+        }
+    }
+]

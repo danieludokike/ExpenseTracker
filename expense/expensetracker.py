@@ -4,7 +4,7 @@ import json
 import os
 
 class ExpenseTracker:
-    def __init__(self, data_file="expense/models/expenses.json"):
+    def __init__(self, data_file="models/expenses.json"):
         self.data_file = data_file
         self.expenses = self.load_expenses()
 
@@ -36,6 +36,7 @@ class ExpenseTracker:
         os.makedirs(os.path.dirname(self.data_file), exist_ok=True) # Ensure dir exists
         with open(self.data_file, "w", encoding="utf-8") as file:
             json.dump(self.expenses, file, indent=4, ensure_ascii=False)
+            print(f"Expenses saved to {self.data_file}")
 
     def load_expenses(self):
         if not os.path.exists(self.data_file):
